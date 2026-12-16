@@ -1,0 +1,7 @@
+{
+  "appId": "com.nutrismart.app",
+  "appName": "Nutri S-Mart",
+  "webDir": "www",
+  "android": { "allowMixedContent": false },
+  "server": { "androidScheme": "https" }
+}

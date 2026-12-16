@@ -1,0 +1,17 @@
+{
+  "name": "nutri-smart",
+  "version": "1.0.0",
+  "description": "Diario alimenticio y gu\u00eda de nutrici\u00f3n deportiva",
+  "scripts": {
+    "build": "esbuild src/backend.js --bundle --minify --format=iife --target=es2020 --outfile=www/backend.js",
+    "android": "npm run build && cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.6.11",
+    "@capacitor/cli": "^7.6.11",
+    "@capacitor/core": "^7.6.11",
+    "esbuild": "^0.28.2",
+    "firebase": "^11.10.0"
+  },
+  "private": true
+}
